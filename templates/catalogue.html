@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}Catalogue{% endblock %}
+
+{% block content %}
+<div class="catalogue-page">
+  <section class="catalogue" data-aos="fade-up">
+    <h2>{{ accessory_data.title }}</h2>
+    <div class="catalogue-card">
+      <div class="image-placeholder">
+        <img src="{{ url_for('static', filename='img/' + accessory_data.image) }}"
+             alt="{{ accessory_data.title }}">
+      </div>
+
+      <div class="info">
+        <p><strong>Category:</strong> {{ accessory_data.category }}</p>
+        <p><strong>Price:</strong> {{ accessory_data.price }}</p>
+        <p><strong>Description:</strong> {{ accessory_data.description }}</p>
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock %}
